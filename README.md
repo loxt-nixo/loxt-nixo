@@ -11,5 +11,7 @@ _  __ `/_  ___/_  __ \_  ___/_  /_ __  __ \
 ```
 
 <a href="https://arnsfh.xyz">
-  <img src="https://raw.githubusercontent.com/loxt-nixo/loxt-nixo/main/images/star-spinning.gif" alt="Website" width="100">
+  <img src="https://raw.githubusercontent.com/loxt-nixo/loxt-nixo/main/images/star-spinning.gif" alt="Website" width="20">
 </a>   
+
+</div>
