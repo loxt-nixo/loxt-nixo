@@ -9,9 +9,11 @@ _  __ `/_  ___/_  __ \_  ___/_  /_ __  __ \
 
 [arnsfh.xyz]
 ```
-
-<a href="https://arnsfh.xyz">
-  <img src="https://raw.githubusercontent.com/loxt-nixo/loxt-nixo/main/images/star-spinning.gif" alt="Website" width="20">
-</a>   
-
 </div>
+
+<div align="center">
+<a href="https://arnsfh.xyz">
+  <img src="https://raw.githubusercontent.com/loxt-nixo/loxt-nixo/main/images/star-spinning.gif" alt="Website" width="26">
+</a>   
+</div>
+
